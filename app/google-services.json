@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "990224978172",
+    "project_id": "chattaplite",
+    "storage_bucket": "chattaplite.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:990224978172:android:fbe06557ef17142a7f8779",
+        "android_client_info": {
+          "package_name": "com.chattaplite.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "990224978172-7d01oeqejd2p0b0skn61jsudvgkhjgqf.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.chattaplite.app",
+            "certificate_hash": "a35fd7078b2c5cbcf5df992341037a33ad159fe3"
+          }
+        },
+        {
+          "client_id": "990224978172-qn769skk588n6kutc1gbnbvp6s8lc2a5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.chattaplite.app",
+            "certificate_hash": "8cffe68d37637a8d7ddacb95b31a59d04c448b4c"
+          }
+        },
+        {
+          "client_id": "990224978172-8ptonhbbuu90iumh26mjq3etk9p21tmm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBHGNXmYj6UHl1JaaCtP5Xo3fBuciK4e6Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "990224978172-8ptonhbbuu90iumh26mjq3etk9p21tmm.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
